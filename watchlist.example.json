@@ -1,0 +1,28 @@
+{
+  "assets": [
+    {
+      "id": "ethereum",
+      "name": "Ethereum",
+      "shareThresholdPct": 1,
+      "tier": "core",
+      "aliases": [
+        "ETH",
+        "Ethereum"
+      ],
+      "accounts": [
+        "ethereum"
+      ],
+      "strongContextTerms": [
+        "ethereum",
+        "eth"
+      ],
+      "categories": [
+        "risk",
+        "staking",
+        "governance"
+      ],
+      "broadAliasSearch": false,
+      "notes": "Example asset; replace with your own watchlist."
+    }
+  ]
+}

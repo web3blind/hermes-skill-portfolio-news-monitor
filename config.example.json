@@ -1,0 +1,21 @@
+{
+  "apiBaseUrl": "https://api.socialdata.tools",
+  "lookbackHours": 168,
+  "queryCount": 15,
+  "stateLimit": 1000,
+  "maxMatchesPerAsset": 3,
+  "maxItemsPerMessage": 8,
+  "maxMessageChars": 3200,
+  "enableBroadAliasSearch": true,
+  "watchlistAccounts": [
+    "Lookonchain",
+    "WuBlockchain",
+    "tier10k"
+  ],
+  "preferredSourceKinds": [
+    "official",
+    "watchlist",
+    "account",
+    "keyword"
+  ]
+}
